@@ -244,9 +244,9 @@
     v(1.2em)
   }
 
-  // Date (right aligned)
+  // Date (left aligned)
   if date != none {
-    align(right)[#date]
+    align(left)[#date]
     v(0.8em)
   }
 
