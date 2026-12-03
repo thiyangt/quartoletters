@@ -5,22 +5,24 @@
 \title{Create a Quarto Letter}
 \usage{
 use_quarto_letter(
-  name = "letter",
-  template = c("university", "general", "academic", "recommendation", "invitation",
+  template = c("universityletter", "general", "academic", "recommendation", "invitation",
     "cover"),
   path = ".",
   overwrite = FALSE
 )
 }
 \arguments{
-\item{name}{Name of the output Quarto document.}
-
 \item{template}{Letter template to use.}
 
-\item{path}{Directory where the document will be created.}
+\item{path}{Directory where the template will be installed.}
 
 \item{overwrite}{Whether to overwrite existing files.}
+
+\item{name}{Name of the output directory.}
+}
+\value{
+Invisibly returns the path to the installed template.
 }
 \description{
-Create a Quarto Letter
+Install a complete Quarto letter template into a project.
 }
