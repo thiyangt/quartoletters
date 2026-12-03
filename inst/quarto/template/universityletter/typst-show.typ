@@ -28,7 +28,10 @@ $if(closing)$
   closing: [$closing$],
 $endif$
 $if(signature)$
-  signature: $signature$,
+  signature: "$signature$",
+$endif$
+$if(signature-logo)$
+  signature-logo: "$signature-logo$",
 $endif$
 $if(signatory)$
   signatory: [$signatory$],

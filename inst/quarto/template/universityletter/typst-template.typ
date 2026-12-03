@@ -11,7 +11,8 @@
   subject: none,
   salutation: "Dear Sir/Madam,",
   closing: "Yours faithfully,",
-  signature: true,
+  signature: none,
+  signature-logo: none,
   signatory: none,
   designation: none,
   department: none,
@@ -25,13 +26,14 @@
   set text(font: font, size: fontsize, lang: "en")
   set par(justify: true, leading: 0.7em, spacing: 1.1em)
 
-  // Sender's institution and department (top left)
-  if institution != none or department != none {
+  // Sender's name, department and institution (top left)
+  if signatory != none or institution != none or department != none {
     align(left)[
+      #if signatory != none [*#signatory* \ ]
       #if department != none [#department \ ]
-      #if institution != none [*#institution*]
+      #if institution != none [#institution]
     ]
-    v(1.2em)
+    v(0.3em)
   }
 
   // Date (left aligned)
@@ -54,8 +56,12 @@
 
   // Recipient
   if recipient != none {
-    [#recipient \ ]
-    if recipient-address != none [#recipient-address]
+    [*To:*]
+    v(-0.3em)
+    pad(left: 1.2em)[
+      #recipient \
+      #if recipient-address != none [#recipient-address]
+    ]
     v(1em)
   }
 
@@ -77,7 +83,20 @@
   if closing != none [#closing]
 
   // Signature block
-  v(if signature { 2.5cm } else { 1cm })
+  // Signature:
+  //  - signature-logo set (e.g. "logo.png")  -> the image is placed above the name
+  //  - signature: true                       -> blank space to sign by hand
+  //  - otherwise                             -> small gap only
+  let sign-space = if signature == none { "false" } else { str(signature) }
+  v(0.8em)
+  if signature-logo != none {
+    image(signature-logo, height: 1.7cm)
+  } else if sign-space == "true" {
+    v(1.7cm)
+  } else {
+    v(0.5cm)
+  }
+  v(0.3em)
   block(breakable: false)[
     #if signatory != none [*#signatory* \ ]
     #if designation != none [#designation \ ]
