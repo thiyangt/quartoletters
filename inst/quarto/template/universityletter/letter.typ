@@ -329,24 +329,24 @@
 // Maps Quarto YAML metadata onto the letter() function.
 
 #show: doc => letter(
-  recipient: [The Vice Chancellor],
+  recipient: [XX XX XXX],
   recipient-address: [University of Example \
 Colombo, Sri Lanka
 
 ],
   through: (
-    [The Head, Department of Statistics],
-    [The Dean, Faculty of Applied Sciences],
+    [The XX, Department of XXXX],
+    [The XX, XXXX],
   ),
   date: [2026-12-03],
   subject: [Request for Approval],
   salutation: [Dear Sir/Madam,],
   closing: [Yours faithfully,],
   signature: "true",
-  signatory: [Thiyanga Shamini Talagala],
-  designation: [Senior Lecturer, Grade I],
-  department: [Department of Statistics],
-  institution: [University of Sri Jayewardenepura],
+  signatory: [XXXXX XXXX],
+  designation: [YYY YYY],
+  department: [ZZZZ ZZZ],
+  institution: [QQQQQ QQQQ],
   fontsize: 11pt,
   doc,
 )
