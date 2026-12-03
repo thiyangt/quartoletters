@@ -1,0 +1,30 @@
+---
+title: "University Letter"
+format:
+  typst:
+    keep-typ: true
+    template-partials:
+      - typst-template.typ
+      - typst-show.typ
+recipient: "XX XX XXX"
+recipient-address: |
+  University of Example\
+  Colombo, Sri Lanka
+date: "2026-12-03"
+subject: "Request for Approval"
+salutation: "Dear Sir/Madam,"
+closing: "Yours faithfully,"
+signature: true
+signatory: "XXXXX XXXX"
+designation: "YYY YYY"
+department: "ZZZZ ZZZ"
+institution: "QQQQQ QQQQ"
+fontsize: 11pt
+---
+
+I am writing to request your kind approval for the matter described below.
+
+Please write the body of your letter here. Standard Markdown works, including
+paragraphs, lists and emphasis.
+
+Thank you for your consideration.
