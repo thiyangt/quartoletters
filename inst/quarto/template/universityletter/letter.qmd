@@ -1,0 +1,33 @@
+---
+title: "University Letter"
+format:
+  typst:
+    keep-typ: true
+    template-partials:
+      - typst-template.typ
+      - typst-show.typ
+recipient: "The Vice Chancellor"
+recipient-address: |
+  University of Example\
+  Colombo, Sri Lanka
+through:
+  - "The Head, Department of Statistics"
+  - "The Dean, Faculty of Applied Sciences"
+date: "2026-12-03"
+subject: "Request for Approval"
+salutation: "Dear Sir/Madam,"
+closing: "Yours faithfully,"
+signature: true
+signatory: "Thiyanga Shamini Talagala"
+designation: "Senior Lecturer, Grade I"
+department: "Department of Statistics"
+institution: "University of Sri Jayewardenepura"
+fontsize: 11pt
+---
+
+I am writing to request your kind approval for the matter described below.
+
+Please write the body of your letter here. Standard Markdown works, including
+paragraphs, lists and emphasis.
+
+Thank you for your consideration.
