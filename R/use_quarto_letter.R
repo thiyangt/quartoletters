@@ -9,7 +9,6 @@
 #'
 #' @return Invisibly returns the path to the installed template.
 #' @export
-
 use_quarto_letter <- function(
     template = c(
       "universityletter",

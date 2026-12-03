@@ -43,9 +43,8 @@
 
   // Recipient
   if recipient != none {
-    [*To:*]
     v(-0.3em)
-    pad(left: 1.2em)[
+    pad(left: 0em)[
       #recipient \
       #if recipient-address != none [#recipient-address]
     ]
